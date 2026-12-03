@@ -1,0 +1,50 @@
+name: 🐞 Bug interno
+description: Un error detectado por el equipo
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "**No pegues credenciales, API keys ni datos personales de clientes.**"
+  - type: dropdown
+    id: ambiente
+    attributes:
+      label: Ambiente
+      options:
+        - Producción
+        - Staging
+        - Local
+    validations:
+      required: true
+  - type: dropdown
+    id: impacto
+    attributes:
+      label: Impacto
+      options:
+        - Crítico (servicio caído o muchos clientes afectados)
+        - Alto (funcionalidad importante fallando)
+        - Medio (hay un workaround)
+        - Bajo (detalle menor)
+    validations:
+      required: true
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: ¿Qué pasa?
+      description: Qué se esperaba y qué ocurre en realidad
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducirlo
+      value: |
+        1. 
+        2. 
+        3. 
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs o ID de la petición
+      description: Mensajes de error, request ID, fecha y hora aproximada
+      render: shell

@@ -1,0 +1,51 @@
+name: 📋 Tarea
+description: Trabajo planificado para el equipo
+title: "[Tarea]: "
+body:
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: ¿Qué hay que hacer?
+      description: Describe la tarea y el contexto necesario
+    validations:
+      required: true
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Criterios de aceptación
+      description: Cuándo se considera terminada
+      value: |
+        - [ ] 
+        - [ ] 
+    validations:
+      required: true
+  - type: dropdown
+    id: prioridad
+    attributes:
+      label: Prioridad
+      options:
+        - Alta
+        - Media
+        - Baja
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Servicio o área
+      options:
+        - SMS
+        - WhatsApp
+        - Llamadas
+        - Email
+        - Acortador de URL
+        - Validación de teléfonos
+        - Facturación
+        - Portal / Web
+        - Infraestructura
+        - Otro
+  - type: textarea
+    id: notas
+    attributes:
+      label: Notas o enlaces relacionados
+      description: Issues, PRs o documentos relacionados
